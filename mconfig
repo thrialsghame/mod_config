@@ -10,7 +10,7 @@ CE VIP 295
 CE BETA 301
 CE VIP 300
 
-31.2.210
+31.2_210
 CE MA 42
 CE BETA 305
 CE LITE 304
@@ -39,7 +39,7 @@ MessageCE = I am aware that someone is repeatedly selling my VIP mod. Because of
 
 MessageTE = Update to the latest version of mod, all previous mod will be disabled soon. Ignore if you are updated...
 
-OnModifyFileCE
+ModifyFileCE
 ModifyFileTE
 
 CCS 22
