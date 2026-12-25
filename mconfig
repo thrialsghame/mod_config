@@ -26,7 +26,7 @@ TE LITE 299
 TE VIP 300
 TE VIP 302
 
-MessageAll = Tip: For better mod menu view, enable Auto size vertically under Settings (⚙)... Tap the gear icon to enter or exit Settings...
+OnMessageAll = Merry Christmas! ❤️
 
 MessageCE = I am aware that someone is repeatedly selling my VIP mod. Because of this, I will disable all VIP mods. Those loyal ones can contact me for a new one!
 
